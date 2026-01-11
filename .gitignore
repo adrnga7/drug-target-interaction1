@@ -1,0 +1,29 @@
+data/raw/*.csv
+data/processed/*.csv
+data/features/*.pkl
+
+# Models (trop gros)
+models/*.pkl
+models/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
